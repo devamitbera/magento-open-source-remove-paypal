@@ -1,0 +1,21 @@
+{
+  "name": "devamitbera/opensource-remove-paypal",
+  "license": "OSL-3.0",
+  "version": "1.0.0",
+  "description": "Remove Paypal from magento Open Source",
+  "require": {
+    "magento/product-community-edition": "^2.4.8"
+  },
+  "replace": {
+    "paypal/module-braintree": "*",
+    "paypal/module-braintree-core": "*",
+    "paypal/module-braintree-customer-balance": "*",
+    "paypal/module-braintree-edge": "*",
+    "paypal/module-braintree-gift-card": "*",
+    "paypal/module-braintree-gift-card-account": "*",
+    "paypal/module-braintree-gift-wrapping": "*",
+    "paypal/module-braintree-graph-ql": "*",
+    "paypal/module-braintree-reward": "*"
+  },
+  "minimum-stability": "stable"
+}
